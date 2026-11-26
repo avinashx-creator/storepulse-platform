@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Secrets and credentials
+*.pem
+*.key
+credentials.json
+service-account*.json
+*secret*
+
+# Terraform state and local files
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfplan
+*.tfvars
+crash.log
+
+# Backups
+*backup*
+*.bak
+*.old
+
+# Local data and exports
+*.csv
+*.xlsx
+*.log
+
+# OS files
+.DS_Store
